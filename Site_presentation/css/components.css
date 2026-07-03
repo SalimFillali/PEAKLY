@@ -166,7 +166,7 @@
 
 .card_panel p{
   color: var(--color-text-muted);
-  font-size: 0.84rem;
+  font-size: 18px;
 }
 
 .card_panel .card_kpi_value{
@@ -520,8 +520,8 @@ td.cell_center{ text-align: center; }
 }
 
 .rec_card .rec_number{ font-size: 0.68rem; color: var(--color-gold); font-weight: 800; letter-spacing: 1px; }
-.rec_card h3{ margin-top: 5px; font-size: 0.96rem; }
-.rec_card .rec_why{ margin-top: 7px; font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600; }
+.rec_card h3{ margin-top: 5px; font-size: 22px; }
+.rec_card .rec_why{ margin-top: 7px; font-size: 18px; color: var(--color-text-muted); font-weight: 600; }
 
 .hub_diagram{
   position: relative;
@@ -582,7 +582,7 @@ td.cell_center{ text-align: center; }
   border-radius: var(--radius-large);
   border: var(--border-thin) solid var(--color-border);
   cursor: pointer;
-  transition: border-color var(--speed-normal) ease, box-shadow var(--speed-normal) ease;
+  transition: border-color var(--speed-normal) ease, box-shadow var(--speed-normal) ease !important;
 }
 
 .video_card:hover{
@@ -610,8 +610,9 @@ td.cell_center{ text-align: center; }
   align-items: center;
   justify-content: center;
   background: rgba(11, 10, 8, 0.35);
-  transition: opacity var(--speed-normal) ease;
+  transition: opacity var(--speed-normal) ease !important;
   pointer-events: none;
+  z-index: 12 !important;
 }
 
 .video_card:hover .video_play_icon{
@@ -625,3 +626,63 @@ td.cell_center{ text-align: center; }
   border-top: var(--border-thin) solid var(--color-border);
 }
 
+/* === MASQUER LES ANCIENS CONTENEURS PENDANT LE ZOOM === */
+.zoomable_video {
+  position: relative;
+  z-index: 1000; /* Assure que cette vidéo est toujours au-dessus */
+}
+
+/* Masque TOUS les conteneurs .video_card pendant le zoom de la vidéo principale */
+.zoomable_video:hover ~ .video_card,
+.zoomable_video:hover ~ .video_card * {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  position: absolute !important;
+  left: -9999px !important; /* Déplace hors de l'écran */
+}
+
+/* Fond noir immersif (couvre toute la page) */
+.zoomable_video::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 999;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Active le fond noir pendant le zoom */
+.zoomable_video:hover::before {
+  opacity: 1;
+}
+
+/* Animation de zoom centrée (remplace l'ancien effet) */
+.zoomable_video:hover video {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) scale(1.3) !important;
+  width: 80vw !important;
+  height: auto !important;
+  max-height: 80vh !important;
+  z-index: 1001 !important;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.6) !important;
+  border-radius: 12px !important;
+}
+
+/* Icône de lecture pendant le zoom */
+.zoomable_video:hover .video_play_icon {
+  opacity: 1 !important;
+  transform: scale(1.5) !important;
+  background: rgba(255, 215, 0, 0.9) !important;
+}
+
+/* Légende pendant le zoom */
+.zoomable_video:hover .video_caption {
+  opacity: 0 !important;
+}

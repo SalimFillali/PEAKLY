@@ -15,7 +15,7 @@
 
 </head>
 <body>
-  <div class="particles"></div>
+<div class="particles"></div>
 
 <audio id="ambient_audio" src="assets/audio/ambiance.mp3" loop preload="none"></audio>
 
@@ -70,44 +70,46 @@
   <div class="section_head">
     <div class="section_number">08</div>
     <h2>Peakly connect</h2>
-  </div>
-  <div class="card_panel">
-    <p>Un investisseur filtre directement dans Peakly Connect : <em>« Montrez-moi uniquement les artistes Pop qui ont pris +20% d'abonnés ce mois-ci. »</em> Mise en relation rapide et simplifier avec les artiste de cette catégorie.</p>
-  </div>
-  <div class="grid_row grid_cols_3">
 
-  <div class="video_card">
-    <video src="assets/videos/demo-landing-page.mp4" muted loop playsinline preload="metadata"></video>
-    <div class="video_play_icon">
-      <svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+
+  <div class="grid_row grid_cols_2">
+
+    <div class="grid_row">
+        <div class="card_panel">
+          <p>Comment ça marche ? <em>Les étapes pour nos différents clients</em> Mise en relation rapide et simplifier avec les artiste de cette catégorie.</p>
+        </div>
+      <div class="card_panel">
+        <div class="card_kpi_value">CÔTÉ PRO</div>
+        <h3>Validation SIRET / Kbis obligatoire</h3>
+        <p>Preuve d'activité réelle dans l'industrie exigée à l'inscription, pour écarter les faux labels et les arnaques.</p>
+      </div>
+      <div class="card_panel">
+        <div class="card_kpi_value">CÔTÉ AMATEUR</div>
+        <h3>Quota de candidatures gratuites</h3>
+        <p>3 candidatures par mois en Freemium, illimité en Premium, ce qui force les artistes à ne postuler que sur les offres pertinentes et protège les recruteurs du spam.</p>
+      </div>
     </div>
-    <div class="video_caption">Filtrer les artistes par croissance</div>
-  </div>
 
-  <div class="video_card">
-    <video src="assets/videos/demo-fiche-artiste.mp4" muted loop playsinline preload="metadata"></video>
-    <div class="video_play_icon">
-      <svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+    <div class="grid_row">
+
+      <div class="video_card zoomable_video">
+        <video src="assets/videos/demo-landing-page.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="video_play_icon">
+          <svg width="60" height="60" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+        </div>
+        <div class="video_caption">Filtrer les artistes par croissance</div>
+      </div>
+
     </div>
-    <div class="video_caption">Ouvrir une fiche artiste</div>
   </div>
-
-  <div class="video_card">
-    <video src="assets/videos/demo-fiche-pro.mp4" muted loop playsinline preload="metadata"></video>
-    <div class="video_play_icon">
-      <svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-    </div>
-    <div class="video_caption">Mise en relation avec le label</div>
   </div>
-
-</div>
-
 </main>
 
 <script src="js/cursor.js"></script>
 <script src="js/transitions.js"></script>
 <script src="js/navigation.js"></script>
 <script src="js/audio-ambient.js"></script>
+<script src="js/particules_animate.js"></script>
 <script src="js/video.js"></script>
 
 </body>
