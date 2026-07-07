@@ -1,0 +1,8 @@
+<svg width="240" height="140" viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="20" width="224" height="100" rx="16" fill="#f7f2d4" stroke="#c6a34b" stroke-width="4"/>
+  <rect x="24" y="36" width="192" height="68" rx="10" fill="#fff8d8" stroke="#8f6b1f" stroke-width="2"/>
+  <text x="120" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f6f3b">FAKE</text>
+  <text x="120" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f6f3b">BILL</text>
+  <circle cx="62" cy="70" r="18" fill="#1f6f3b" opacity="0.18"/>
+  <circle cx="178" cy="70" r="18" fill="#c6a34b" opacity="0.22"/>
+</svg>

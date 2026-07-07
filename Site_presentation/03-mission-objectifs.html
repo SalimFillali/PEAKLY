@@ -44,20 +44,7 @@
 
 <a class="nav_arrow prev" href="02-à-propos.html" aria-label="Diapositive précédente">&#8249;</a>
 <a class="nav_arrow next" href="04-méthode-outils.html" aria-label="Diapositive suivante">&#8250;</a>
-<nav class="nav_dots">
-    <a class="dot is_active" href="index.html" aria-label="Aller à : Peakly"></a>
-    <a class="dot" href="02-à-propos.html" aria-label="Aller à : Notre Client "></a>
-    <a class="dot" href="03-mission-objectifs.html" aria-label="Aller à : Notre mission & objectifs"></a>
-    <a class="dot" href="04-méthode-outils.html" aria-label="Aller à : Notre méthode & outils"></a>
-    <a class="dot" href="05-axes-d'analyse.html" aria-label="Aller à : Analytic"></a>
-    <a class="dot" href="06-visualisations.html" aria-label="Aller à : Dashboard Power BI"></a>
-    <a class="dot" href="07-recommandations.html" aria-label="Aller à : Notre vision"></a>
-    <a class="dot" href="08-perspectives-evolution.html" aria-label="Aller à : Notre future"></a>
-    <a class="dot" href="09-conclusion.html" aria-label="Aller à : Conclusion"></a>
-    <a class="dot" href="10-our-team.html" aria-label="Aller à : Nous"></a>
-    <a class="dot" href="11-remerciement.html" aria-label="Aller à : Remerciements"></a>
-</nav>
-<div class="nav_counter"><span class="current">3</span> / <span class="total">11</span></div>
+
 
 <div class="hero_bg" aria-hidden="true">
   <div class="hero_bokeh spot_1"></div>
@@ -65,29 +52,62 @@
   <div class="hero_bokeh spot_3"></div>
 </div>
 
-<main class="page_content" id="probleme-stats">
+<main class="page_content" id="mission-objectifs">
 
   <div class="section_head">
     <div class="section_number">03</div>
     <h2>Notre mission & objectifs</h2>
   </div>
 
-  <div class="grid_row grid_cols_3">
-    <div class="card_panel card_kpi centre"><div class="card_kpi_value">Etude de marché - Monde et France</div><div class="card_kpi_label">Les arabes toujours un problème</div></div>
+  <!-- Grille principale en 3 colonnes -->
+  <div class="grid_row grid_cols_3" style="gap:24px; align-items:start;">
+
+    <!-- Colonne 1 : Étude de marché + Artistes + Labels (disposition verticale) -->
+    <div class="grid_row">
+      <div class="card_panel card_kpi" style="width:fit-content; margin:0 auto;">
+        <div class="card_kpi_value">Étude de marché</div>
+        <div class="card_kpi_label">Monde et France</div>
+      </div>
+
+      <div class="grid_row grid_cols_2">
+        <div class="card_panel card_kpi">
+          <div class="card_kpi_value">Artistes</div>
+          <div class="card_kpi_label">Le catalogue streaming et les concerts</div>
+        </div>
+        <div class="card_panel card_kpi">
+          <div class="card_kpi_value">Labels / Investisseurs</div>
+          <div class="card_kpi_label">Les labels et la bourse</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Colonne 2 : Flèche centrée verticalement -->
+    <div style="display:flex; align-items:center; justify-content:center; margin-top: 50px;">
+      <div class="mission_arrow" aria-hidden="true" style="font-size:4.5rem; font-weight:1400; color:#d6a84a;">
+        →
+      </div>
+    </div>
+
+    <!-- Colonne 3 : Peakly Connect -->
+    <div style="display:flex; align-items:center;">
+      <div class="card_panel card_kpi" style="min-height:220px; display:flex; flex-direction:column; justify-content:center;">
+        <div class="card_kpi_value">Peakly Connect</div>
+        <div class="card_kpi_label">La plateforme d'investissement</div>
+      </div>
+    </div>
+
   </div>
 
-  <div class="grid_row grid_cols_3" style="margin-top:16px;">
-    <div class="card_panel card_kpi"><div class="card_kpi_value">Côté Artistes</div><div class="card_kpi_label">Le catalogue streaming et les concerts</div></div>
-    <div class="card_panel card_kpi"><div class="card_kpi_value">Côté Labels</div><div class="card_kpi_label">Les labels et la bourse</div></div>
-    <div class="card_panel card_kpi"><div class="card_kpi_value">Côté Investisseurs</div><div class="card_kpi_label">Les plateformes d'investissement</div></div>
+  <div class="insight_tag" style="margin-top:24px;">
+    <span class="insight_label">Constat</span>
+    Le problème n'est pas le manque de musique, mais la difficulté de compréhension de ces différents acteurs qui ne parlent pas tous la même langue.
   </div>
-  <div class="insight_tag" style="margin-top:16px;"><span class="insight_label">Constat</span>Le problème n'est pas le manque de musique, mais la difficulté de compréhension de ces différent acteur qui ne parle pas tous la même langue.</div>
 
 </main>
 
 <script src="js/cursor.js"></script>
 <script src="js/transitions.js"></script>
-<script src="js/navigation.js"></script>
+
 <script src="js/particules_animate.js"></script>
 <script src="js/audio-ambient.js"></script>
 
