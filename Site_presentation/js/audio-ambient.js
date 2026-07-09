@@ -8,14 +8,16 @@
 
 (function () {
   var STORAGE_KEY = 'peakly_ambient_sound';
+  var TIME_KEY = 'peakly_ambient_time';
+
+  var audio, btn, vinylWidget;
 
   document.addEventListener('DOMContentLoaded', function () {
-    var audio = document.getElementById('ambient_audio');
-    var btn = document.getElementById('audio_toggle_btn');
+    audio = document.getElementById('ambient_audio');
+    btn = document.getElementById('audio_toggle_btn');
+    vinylWidget = document.getElementById('vinyl_widget_el');
 
     if (!audio || !btn) return;
-
-    var TIME_KEY = 'peakly_ambient_time';
 
     // Sauvegarde la position toutes les 250 ms
     setInterval(function () {
@@ -24,11 +26,11 @@
         }
     }, 250);
 
-
     function setPlayingState(isPlaying) {
       btn.classList.toggle('is_playing', isPlaying);
       btn.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
       btn.setAttribute('aria-label', isPlaying ? 'Couper la musique d\'ambiance' : 'Activer la musique d\'ambiance');
+      vinylWidget?.classList.toggle('is_playing', isPlaying);
     }
 
     /* Reprend la lecture si l'utilisateur l'avait activée sur une page précédente */
@@ -62,7 +64,8 @@
       }
     });
   });
+
   window.addEventListener('beforeunload', function () {
-    localStorage.setItem(TIME_KEY, audio.currentTime);
-});
+    if (audio) localStorage.setItem(TIME_KEY, audio.currentTime);
+  });
 })();
